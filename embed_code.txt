@@ -1,0 +1,10 @@
+Video URL:
+https://m3334fd.github.io/player/?list=https://raw.githubusercontent.com/m3334fd/e713b1ed452e2dd8/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://m3334fd.github.io/player/?list=https://raw.githubusercontent.com/m3334fd/e713b1ed452e2dd8/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng ([DeadToons]): https://user-images.dizzyhost.tech/subtitles/b4823756835390951c92f8948b649bb9.ass
+  - eng (Signs & Songs - ENG (ASS)): https://user-images.dizzyhost.tech/subtitles/a0b9c734f237d2d08da1dd9b38f6420b.ass
+  - eng (Dialog - ENG (ASS)): https://user-images.dizzyhost.tech/subtitles/dfa4120c8a074936ad6a104ae948de36.ass
